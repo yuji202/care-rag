@@ -1,0 +1,97 @@
+[
+  {
+    "id": "hkust1_co2_ch4_iast_298k",
+    "material": "HKUST-1",
+    "metric": "Selectivity",
+    "value": 18.4,
+    "unit": "",
+    "conditions": {
+      "gas_system": "CO2/CH4",
+      "feed_composition": "50/50",
+      "temperature": "298 K",
+      "pressure": "1 bar",
+      "method": "IAST"
+    },
+    "publication": {
+      "title": "Curated sample records for condition-aware MOF comparison",
+      "year": 2026
+    },
+    "evidence": "HKUST-1 reports CO2/CH4 IAST selectivity of 18.4 for an equimolar mixture at 298 K and 1 bar."
+  },
+  {
+    "id": "mg_mof_74_co2_ch4_iast_298k",
+    "material": "Mg-MOF-74",
+    "metric": "Selectivity",
+    "value": 42.1,
+    "unit": "",
+    "conditions": {
+      "gas_system": "CO2/CH4",
+      "feed_composition": "50/50",
+      "temperature": "298 K",
+      "pressure": "1 bar",
+      "method": "IAST"
+    },
+    "publication": {
+      "title": "Curated sample records for condition-aware MOF comparison",
+      "year": 2026
+    },
+    "evidence": "Mg-MOF-74 reports CO2/CH4 IAST selectivity of 42.1 for an equimolar mixture at 298 K and 1 bar."
+  },
+  {
+    "id": "uio66_co2_ch4_iast_298k",
+    "material": "UiO-66",
+    "metric": "Selectivity",
+    "value": 9.7,
+    "unit": "",
+    "conditions": {
+      "gas_system": "CO2/CH4",
+      "feed_composition": "50/50",
+      "temperature": "298 K",
+      "pressure": "1 bar",
+      "method": "IAST"
+    },
+    "publication": {
+      "title": "Curated sample records for condition-aware MOF comparison",
+      "year": 2026
+    },
+    "evidence": "UiO-66 reports CO2/CH4 IAST selectivity of 9.7 for an equimolar mixture at 298 K and 1 bar."
+  },
+  {
+    "id": "mil53al_co2_ch4_iast_273k",
+    "material": "MIL-53(Al)",
+    "metric": "Selectivity",
+    "value": 55.0,
+    "unit": "",
+    "conditions": {
+      "gas_system": "CO2/CH4",
+      "feed_composition": "50/50",
+      "temperature": "273 K",
+      "pressure": "1 bar",
+      "method": "IAST"
+    },
+    "publication": {
+      "title": "Curated sample records for condition-aware MOF comparison",
+      "year": 2026
+    },
+    "evidence": "MIL-53(Al) reports CO2/CH4 IAST selectivity of 55.0 for an equimolar mixture at 273 K and 1 bar."
+  },
+  {
+    "id": "zif8_n2_ch4_iast_298k",
+    "material": "ZIF-8",
+    "metric": "Selectivity",
+    "value": 5.3,
+    "unit": "",
+    "conditions": {
+      "gas_system": "N2/CH4",
+      "feed_composition": "50/50",
+      "temperature": "298 K",
+      "pressure": "1 bar",
+      "method": "IAST"
+    },
+    "publication": {
+      "title": "Curated sample records for condition-aware MOF comparison",
+      "year": 2026
+    },
+    "evidence": "ZIF-8 reports N2/CH4 IAST selectivity of 5.3 for an equimolar mixture at 298 K and 1 bar."
+  }
+]
